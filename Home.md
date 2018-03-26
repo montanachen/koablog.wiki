@@ -18,7 +18,7 @@ d-----      2018/3/26  下午 04:34                views
 -a----      2018/3/24  上午 10:21           1598 test.js
 
 
-PS D:\montana\koablog> npm init
+PS D:\montana\koablog> **npm init**
 This utility will walk you through creating a package.json file.
 It only covers the most common items, and tries to guess sensible defaults.
 
