@@ -1,13 +1,21 @@
 * 箭頭函數 2018.03.28 摘錄 ECMAScript 6 入門 page 77
 
 var f = () => 5;
+
 // 等同於
+
 var f = function (){ return 5 };
 
+
+
 var sum = ( num1 , num2 ) => num1 + num2 ;
+
 // 等同於
+
 var sum = function ( num1 , num2 ){
+
   return num1 + num2
+
 };
 
 實作的例子 koablog\app.js
